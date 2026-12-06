@@ -5,5 +5,5 @@
   "notice_links": [],
   "pdf_links": [],
   "raw_text": "Could not write into /var/www/NDVSU/fuel/application/cache/dwoo/compiled/classpath.cache.d17.php, either because the folder is not there (create it) or because of the chmod configuration (please ensure this directory is writable by php), alternatively you can change the directory used with $dwoo->setCompileDir() or provide a custom loader object with $dwoo->setLoader()",
-  "_saved_at": "2026-12-06T17:24:22+00:00"
+  "_saved_at": "2026-12-06T23:31:59+00:00"
 }
